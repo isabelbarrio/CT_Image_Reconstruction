@@ -1,0 +1,1 @@
+Included in this Github directory is code generated throughout our project. Each team member experimented with different classical and machine learning CT reconstruction methods, hence each file should be viewed as self-contained.
